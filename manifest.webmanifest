@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "mi-render",
+  "short_name": "mi-render",
+  "description": "Planos, mediciones y obra",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f5f6",
+  "theme_color": "#f3f5f6",
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icono-recorte.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
