@@ -1,0 +1,1 @@
+export{Z as obraSummary,$ as shoppingXLSX}from"./App-x1lDD8N7.js";
