@@ -1,0 +1,1 @@
+var e=null,t=t=>{e=t},n=t=>e?.(t),r=e=>`modelo:${e.slice(2)}`;export{n,t as r,r as t};

@@ -1,1 +1,0 @@
-export{Z as obraSummary,$ as shoppingXLSX}from"./App-DeDtuHB4.js";

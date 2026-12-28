@@ -1,0 +1,1 @@
+var e=`precios:bc3`,t=()=>{try{return localStorage.getItem(`mr_base`)||null}catch{return null}},n=e=>{try{e?localStorage.setItem(`mr_base`,e):localStorage.removeItem(`mr_base`)}catch{}};export{t as n,n as r,e as t};

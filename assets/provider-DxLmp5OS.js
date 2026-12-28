@@ -1,0 +1,5 @@
+var e=[],t=t=>{e.push(t),n=null},n=null;function r(){return n??=(async()=>{for(let t of e){let e=await t().catch(()=>null);if(e)return e}return null})()}var i=(e,t)=>{let n=typeof e==`string`?[{role:`user`,content:e}]:e;return t?[{...n[0],content:`${t}
+
+---
+
+${n[0].content}`},...n.slice(1)]:n};t(async()=>{if(!window.claude?.use)return null;let e=await Promise.race([window.claude.use(`sample`),new Promise(e=>setTimeout(e,8e3,null))]);if(!e)return null;let t=await Promise.resolve(e.limits?.()).catch(()=>null),n=({images:e,onText:t,signal:n,tier:r=`default`})=>({modelTier:r,signal:n,cache:!1,...t?{onText:e=>t(e.text)}:{},...e?.length?{images:e}:{}});return{id:`claude`,label:`Claude`,images:!!t?.images,ask:async(t,r={})=>(await e(i(t,r.system),n(r))).text,json:(t,r={})=>e.json(i(t,r.system),n({...r,onText:void 0}))}});var a=e=>{};t(async()=>null);export{a as n,r as t};
